@@ -43,10 +43,10 @@
             <tr><th>What</th><th>How</th></tr>
             <tr><td>Mood entries, notes and photos</td><td>On your device (and in your own iCloud backup if you turn it on)</td></tr>
             <tr><td>AI features</td><td>Only with your permission; sent through our server to OpenAI to create a reply, not used to train models</td></tr>
-            <tr><td>Streak Buddy (optional)</td><td>Your name, streak, messages and shared routines are kept on our server</td></tr>
+            <tr><td>Streak Buddy (optional)</td><td>Your name, streak, messages, shared routines and the good-wish stamps you send are kept on our server; if you turn on Moo sharing, also what your Moo is wearing, its tent and the places on its latest postcards</td></tr>
             <tr><td>Apple Health (optional)</td><td>Only your sleep and step counts are read, on your device; they are never stored or sent to us, to AI or to analytics</td></tr>
             <tr><td>Data selling</td><td><span class="highlight">Never</span></td></tr>
-            <tr><td>Analytics</td><td>Anonymous usage statistics and crash reports</td></tr>
+            <tr><td>Analytics</td><td>Anonymous usage data (Firebase Analytics, and PostHog in the European Union) and crash reports; you can turn usage data off in Settings</td></tr>
             <tr><td>Ad measurement</td><td>Meta's SDK learns when the app is installed and opened, so we can count installs from our ads; no mood data, no advertising ID</td></tr>
         </table>
         <p><strong>Your emotions are yours. We just help you understand them.</strong></p>
@@ -72,6 +72,8 @@
         <li>Your streak and whether you logged today</li>
         <li>Motivation messages you send to your buddy</li>
         <li>Shared routines, including any short text you write for a step, and your daily check marks</li>
+        <li>Good-wish stamps you send (only which stamp was sent and when)</li>
+        <li>If Moo sharing is on: what your Moo is wearing, its tent decorations and the places on its last 6 postcards (no postcard dates, moods, entries or notes)</li>
         <li>Reports you send and buddies you block</li>
     </ul>
 
@@ -82,7 +84,8 @@
     <ul>
         <li>A random anonymous user ID (you never create an account)</li>
         <li>Your Premium status</li>
-        <li>Anonymous usage statistics and crash reports, which are not linked to your user ID</li>
+        <li>Anonymous usage data: which screens open and which features are used, with an anonymous device ID, sent to Firebase Analytics and PostHog (PostHog data is stored in the European Union). Your moods, notes, crisis and trip dates are never sent, and no session recordings or screenshots are taken. You can turn this off in Settings &rsaquo; Share usage data.</li>
+        <li>Crash reports, which are not linked to your user ID</li>
         <li>App install and launch events with technical device data (device model, OS and app version), sent to Meta to measure our ads; not linked to your user ID</li>
     </ul>
 
@@ -117,7 +120,8 @@
     </ul>
 
     <h2>Streak Buddy</h2>
-    <p>Streak Buddy is optional. When you pair with a friend, your buddy sees your name, your streak, whether you logged today and your progress in shared routines, including the steps you added.</p>
+    <p>Streak Buddy is optional. When you pair with a friend, your buddy sees your name, your streak, whether you logged today, your progress in shared routines, including the steps you added, and the good-wish stamps you send. If Moo sharing is on, your buddy also sees what your Moo is wearing, its tent and the places on its latest postcards. Your moods, entries and notes are never shared.</p>
+    <p>Good-wish stamps are chosen from a fixed list; our server stores only which stamp was sent and when, and shows it only to your buddy. If Moo sharing is on, what your Moo is wearing, its tent decorations and the places on its last 6 postcards are stored on our server and shown only to your Streak Buddy; postcard dates, your moods, entries and notes are not sent. You can turn sharing off in Settings, which deletes the copy on the server. When a pairing is removed or blocked, the stamps and the shared Moo are deleted too.</p>
     <ul>
         <li><strong>Report:</strong> If a shared routine contains inappropriate text, you can report it. The routine, its text, both users' anonymous IDs and your buddy's name are sent to us for review. We may remove content or end the pairing.</li>
         <li><strong>Block:</strong> Blocking ends the pairing, deletes your shared routines and prevents you from being paired again. We keep a record of the block.</li>
@@ -131,6 +135,13 @@
     <ul>
         <li>Anonymous sign-in, our server functions and database (Streak Buddy, Premium status)</li>
         <li>Anonymous usage statistics (Analytics) and crash reports (Crashlytics)</li>
+    </ul>
+
+    <h3>PostHog (product analytics)</h3>
+    <ul>
+        <li>Anonymous usage data: which screens open and which features are used, with an anonymous device ID; stored in the European Union</li>
+        <li>Does not receive your moods, notes, crisis or trip dates; no session recordings or screenshots</li>
+        <li>You can turn it off anytime in Settings &rsaquo; Share usage data</li>
     </ul>
 
     <h3>OpenAI</h3>
@@ -160,7 +171,7 @@
     <ul>
         <li><strong>Export:</strong> Download your data anytime (CSV or JSON format)</li>
         <li><strong>Delete:</strong> Settings &rsaquo; Delete account removes all data on your device and your iCloud backup</li>
-        <li><strong>Server data:</strong> Email us to access or delete your Streak Buddy data on our server; removing your buddy ends sharing and deletes your shared routines</li>
+        <li><strong>Server data:</strong> Email us to access or delete your Streak Buddy data on our server; removing your buddy ends sharing and deletes your shared routines, stamps and shared Moo</li>
         <li><strong>AI:</strong> Turn AI features off anytime in Settings &rsaquo; Privacy</li>
         <li><strong>Uninstall:</strong> Removing the app deletes all data on your device</li>
     </ul>
